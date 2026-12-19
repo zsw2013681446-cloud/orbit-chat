@@ -1,0 +1,4 @@
+html body main {isolation:isolate;background:#060e1b!important;color:#eef5ff!important;color-scheme:dark;--main-surface-primary:#0a1422;--bg-primary:#0a1422;--bg-secondary:#152337;--text-primary:#eef5ff;--text-secondary:#b2c4d9;--message-surface:#19304a}
+html body main [data-testid^="conversation-turn-"]{background:transparent!important;color:#eef5ff}
+html body main #thread-bottom,html body main #thread {background:transparent!important}
+html body main form:has(#prompt-textarea){background:#142134;border-radius:28px;color:white}
